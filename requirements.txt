@@ -1,0 +1,8 @@
+﻿pyspark>=3.4.0
+mlflow>=2.10.0
+pandas
+numpy
+matplotlib
+seaborn
+fastapi
+uvicorn

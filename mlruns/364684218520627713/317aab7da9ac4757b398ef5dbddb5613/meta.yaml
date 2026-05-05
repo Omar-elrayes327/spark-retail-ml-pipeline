@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/omarelrayes/Downloads/ecom_demand_forecasting/mlruns/364684218520627713/317aab7da9ac4757b398ef5dbddb5613/artifacts
+end_time: 1777817782557
+entry_point_name: ''
+experiment_id: '364684218520627713'
+lifecycle_stage: active
+run_id: 317aab7da9ac4757b398ef5dbddb5613
+run_name: customer_kmeans
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777817762856
+status: 3
+tags: []
+user_id: omarelrayes
