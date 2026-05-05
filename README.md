@@ -35,3 +35,34 @@
 ---
 
 ## 📁 Project Structure
+ecom_demand_forecasting/
+├── data/
+│ ├── raw/ # Place global_ecommerce_forecasting.csv here
+│ ├── processed/ # Cleaned data (Parquet-ready)
+│ └── models/ # Spark model backups
+├── models/exported/ # Final trained models (forecast & segmentation)
+├── plots/ # EDA visualizations
+├── src/
+│ ├── config.py # Central paths & Spark configs
+│ ├── data_ingestion.py # Data Engineer role
+│ ├── eda_visualization.py # Data Analyst role
+│ ├── feature_engineering.py # ML Engineer: Features
+│ ├── forecasting_model.py # ML Engineer + MLOps: Forecasting
+│ ├── segmentation_model.py # ML Engineer + MLOps: Segmentation
+│ └── deploy_model.py # MLOps Engineer: Inference
+├── main.py # Pipeline orchestrator
+├── mlruns/ # MLflow tracking folder
+└── README.md
+
+
+
+---
+
+## ⚙️ Setup & Installation
+
+### 1. Clone & Navigate
+```bash
+git clone https://github.com/yourusername/pyspark-ecom-demand-segmentation.git
+cd pyspark-ecom-demand-segmentation
+
+
